@@ -1,1 +1,1 @@
-#**Welcome to the McMMOx Wiki!**
+# **Welcome to the McMMOx Wiki!**
