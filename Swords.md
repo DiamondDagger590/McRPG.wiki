@@ -1,4 +1,4 @@
-**Swords** is an skill that adds various abilities to make fighting with a sword more effective. Most of these circle around the Default Ability, Bleed, and buffing it.
+**Swords** is an skill that adds various abilities to make fighting with a sword more effective. Most of these circle around the default ability, Bleed, and buffing it.
 
 ## XP Gain
 Experience is gained through hitting mobs or players with a sword. Based off server configuration, different sword materials can give different bonuses to the exp gained by hitting a mob with a gold sword giving the most (1.5* exp) by default.
@@ -9,7 +9,7 @@ This ability is usable by everyone regardless of player's level. By default this
 
 ## Passive Unlocked Abilities
 ### Bleed+
-Bleed+ is a Bleed modifier that increases the amount of damage dealt by the Default Ability. This ability is unlocked by default once a player's swords skill reaches level **50** with the max tier being available at level **500**. This ability does not have a 100% activation rate, instead it starts at a base 10% chance capping at a 25% chance with a default configuration. The ability by default deals an extra half heart of damage which can be changed in the configuration.
+Bleed+ is a Bleed modifier that increases the amount of damage dealt by the default ability. This ability is unlocked by default once a player's swords skill reaches level **50** with the max tier being available at level **500**. This ability does not have a 100% activation rate, instead it starts at a base 10% chance capping at a 25% chance with a default configuration. The ability by default deals an extra half heart of damage which can be changed in the configuration.
 
 ### Deeper Wound
 Deeper Wound is a Bleed modifier that increases the duration of the Bleed affect. This ability is unlocked by default once a player's swords skill reaches level **225** with the max tier being available at level **750**. This ability is one of the most powerful modifiers, however it does not boast a 100% activation rate. Every tier upgrade will upgrade the activation rate and/or the duration boost. By default, a Tier I Deeper Wound has a 33.3% chance of giving 2 extra seconds to Bleed. At the max tier, this has a 75% chance of extending the duration by 8 seconds, making it a very punishing ability when combined with Bleed+.
