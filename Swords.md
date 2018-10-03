@@ -1,7 +1,7 @@
 **Swords** is an skill that adds various abilities to make fighting with a sword more effective. Most of these circle around the default ability, Bleed, and buffing it.
 
 ## XP Gain
-Experience is gained through hitting mobs or players with a sword. Based off server configuration, different sword materials can give different bonuses to the exp gained by hitting a mob with a gold sword giving the most (1.5* exp) by default.
+Experience is gained through hitting mobs or players with a sword. Based off server configuration, different sword materials can give different bonuses to the exp gained by hitting a mob, with a gold sword giving the most (1.5* exp) by default.
 
 ## Default Ability
 ### Bleed
