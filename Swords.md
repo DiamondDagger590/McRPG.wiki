@@ -1,0 +1,25 @@
+**Swords** is an skill that adds various abilities to make fighting with a sword more effective. Most of these circle around the Default Ability, Bleed, and buffing it.
+
+## XP Gain
+Experience is gained through hitting mobs or players with a sword. Based off server configuration, different sword materials can give different bonuses to the exp gained by hitting a mob with a gold sword giving the most (1.5* exp) by default.
+
+## Default Ability
+### Bleed
+This ability is usable by everyone regardless of player's level. By default this should max out at the highest swords level; 1000. This will grant a 33% chance of inflicting Bleed on a player. This ability has a few distinctions from the original McMMO that should be noted. First of all, Bleed by default is incapable of dealing the finishing blow to an entity. The config by default is set so Bleed will not inflict damage after the user is at 2 hearts or below. The next distinction is a cap to how many players can be affected by Bleed. While any number of mobs can be afflicted at once by Bleed, a player can only inflict Bleed on two other players at once by default. This is in an effort to prevent exploitation of the Vampire ability and creating a spam click for regen meta, since Vampire only works on players. Bleed can also be set to pierce through armour although this option should only be used for OP servers since with Bleed+, this can be very over powered. The final distinction is that by default, players afflicted by Bleed will have an immunity from being affected by it again for 5 seconds. This can be enabled, disabled, as well as have the duration changed in the configuration. This ability's activation rate is not based off of damage, meaning it is viable to spam click in order to inflict a player with Bleed very quickly. 
+
+## Passive Unlocked Abilities
+### Bleed+
+Bleed+ is a Bleed modifier that increases the amount of damage dealt by the Default Ability. This ability is unlocked by default once a player's swords skill reaches level **50** with the max tier being available at level **500**. This ability does not have a 100% activation rate, instead it starts at a base 10% chance capping at a 25% chance with a default configuration. The ability by default deals an extra half heart of damage which can be changed in the configuration.
+
+### Deeper Wound
+Deeper Wound is a Bleed modifier that increases the duration of the Bleed affect. This ability is unlocked by default once a player's swords skill reaches level **225** with the max tier being available at level **750**. This ability is one of the most powerful modifiers, however it does not boast a 100% activation rate. Every tier upgrade will upgrade the activation rate and/or the duration boost. By default, a Tier I Deeper Wound has a 33.3% chance of giving 2 extra seconds to Bleed. At the max tier, this has a 75% chance of extending the duration by 8 seconds, making it a very punishing ability when combined with Bleed+.
+
+### Vampire
+Vampire is a Bleed modifier that restores health to the player who inflicted the Bleed status effect. This ability is unlocked by default once a player's swords skill reaches level **450** with the max tier being available at level **900**. The ability at the first tier has a powerful 50% activation rate capping at a 90% rate once it reaches its max tier. This will heal the user by half a heart every time a player is affected by bleed. Bleed+ does not affect this ability, however Deeper Wound compliments it well, giving the player more chance at healing.
+
+## Active Unlocked Abilities
+### Rage Spike
+Rage Spike is an ability that is activated by a player holding down their crouch button for the needed time to charge up the attack. The player then shoots forward, dealing damage and knockback to any other entities that are collided with. 
+
+## Serrated Strikes
+Bringing back a familiar ability from the original plugin, Serrated Strikes is an ability that has been slightly modified for this version. No longer does it do an AOE bleed affect nor extra damage. Instead it increases the chance of Bleed being activated by a sizable amount (this includes enemies hit by the *sweeping* effect). The ability is unlocked by default once a player's swords skill reaches level **150** with the max tier being available at level **600**. Each upgrade increases the buff to activation rate as well as the duration of the ability itself. At the first tier, the ability has a mild 5% increase and lasts for 3 seconds. This would give a level 1000 player a 38% chance at inflicting Bleed. Once maxed, this ability gives a generous 20% increase and lasts for 8 seconds giving a level 1000 player a 53% chance at inflicting Bleed. 
