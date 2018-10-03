@@ -1,3 +1,4 @@
+# **Navigation**
 * Install
 * [FAQ](https://github.com/Eunoians/Mcmmox/wiki/FAQ)
 #### Skills
