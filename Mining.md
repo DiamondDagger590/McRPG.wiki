@@ -1,7 +1,7 @@
 **Mining** is a skill that adds various abilities to make mining a more worthwhile experience. Mining as a skill before felt a bit lack luster, having only the double drop as a viable ability since the explosive perks didn't do much, thus the addition of new abilities in order to spice it up.
 
 ## XP Gain
-Experience is gained through mining blocks and ores that have been naturally generated in the world. Upon a brand new install of McMMOx, every block is considered 'natural'. Only after McMMOx has been on the server will placing blocks be tracked. Updating an old McMMOx jar will not tamper with any old tracking.
+Experience is gained through mining blocks and ores that have been naturally generated in the world. Upon a brand new install of McMMOx, every block is considered 'natural'. Only after McMMOx has been on the server will placing blocks be tracked. Updating an old McMMOx jar will not tamper with any old tracking. McMMOx will also be able to continue tracking blocks that have been tracked under a prior McMMO install.
 
 ## Default Ability
 ### Double Drop
