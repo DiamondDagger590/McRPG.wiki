@@ -15,7 +15,7 @@ Farmers Diet is an ability that increases the amount of hunger crop based items 
 This ability gives players a chance to find items when harvesting crops. At the first level, the items found are fairly basic, ranging from cobble to clay. At the max tier, players can find items as rare as diamonds when harvesting crops and the more basic items will have a much low chance of appearing. More info will be added later.
 
 ### Replanting
-Replanting is an ability that has a chance at replanting crops after mining them without consuming a crop to place down. At the first tier there is a 10% chance of this occurring. Once reaching the max tier, a player has a 75% chance for Replanting to occur and the crop has a 33% chance at reaching up to its second stage of growth instantly. More info will be added later.
+Replanting is an ability that has a chance at replanting crops after harvesting them, without consuming a crop to place down. At the first tier there is a 10% chance of this occurring. Once reaching the max tier, a player has a 75% chance for Replanting to occur and the crop has a 33% chance at reaching up to its second stage of growth instantly. More info will be added later.
 
 ## Active Unlocked Abilities
 ### Mass Harvest
