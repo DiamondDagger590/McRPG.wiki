@@ -4,5 +4,6 @@
 #### Skills
 * [Swords](https://github.com/Eunoians/Mcmmox/wiki/Swords)
 * [Mining](https://github.com/Eunoians/Mcmmox/wiki/Mining)
+* [Acrobatics](https://github.com/Eunoians/Mcmmox/wiki/Acrobatics)
 * [Herbalism](https://github.com/Eunoians/Mcmmox/wiki/Herbalism)
 * [Abilities](https://github.com/Eunoians/Mcmmox/wiki/Abilities)
