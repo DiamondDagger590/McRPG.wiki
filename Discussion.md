@@ -1,0 +1,2 @@
+# Discord
+The easiest way to reach us is through Discord! Join through the [link](https://discord.gg/Ezr3gCZ) and come say hi! If it's a bug report or feature request please submit it as an issue on GitHub. If its help with config, questions about the plugin, or just general discussion then Discord is the perfect place to go to get in touch with us!
