@@ -9,3 +9,4 @@
 * [Acrobatics](https://github.com/Eunoians/Mcmmox/wiki/Acrobatics)
 * [Herbalism](https://github.com/Eunoians/Mcmmox/wiki/Herbalism)
 * [Abilities](https://github.com/Eunoians/Mcmmox/wiki/Abilities)
+* [Unarmed](https://github.com/Eunoians/McMMOx/wiki/Unarmed)
