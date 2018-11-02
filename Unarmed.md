@@ -1,4 +1,4 @@
-**Unarmed** is an skill that adds various abilities to make fighting with your fist more effective. By default McMMOX boosts damage dealt with a fist by 2, dealing a heart and a half per hit.
+**Unarmed** is an skill that adds various abilities to make fighting with your fist more effective. By default McMMOX boosts damage dealt with a fist by 2, dealing a heart and a half per hit. Disarm has also had its mechanics changed from the original plugin! Instead of dropping the item on the ground, instead the plugin searches for the first empty slot in a player's inventory. If none are found, then the item will be dropped on the ground.
 
 ## XP Gain
 Experience is gained through hitting mobs or players with your fist. 
