@@ -12,7 +12,7 @@ This ability is usable by everyone regardless of player's level. By default this
 Tighter Grip is a Sticky Fingers modifier. This ability at the base tier adds in a +5% resistance to being disarmed, reaching a 40% increase at the max tier, allowing for a 90% resistance rate against Disarm. More info will be added later
 
 ### Disarm
-Disarm is a popular ability that is most often associated with the Unarmed ability. The ability has a chance at making an opponent drop their held item. At the base tier, this ability has a 1% chance of activation capping at a 7.5% chance at max tier. This has been majorly nerfed from the old McMMO due to the fact that it was extremely spammable and easily abused. More info will be added later.
+Disarm is a popular ability that is most often associated with the Unarmed ability. The ability has a chance at making an opponent drop their held item. At the base tier, this ability has a 1% chance of activation capping at a 7.5% chance at max tier. This has been majorly nerfed from the old McMMO due to the fact that it was extremely spammable and easily abused, often resulting in the skill overall being disabled. More info will be added later.
 
 ### Iron Arm
 Iron Arm is an ability that is unlocked early on. This ability has different mechanics than the original in order to counter the frequent complaints against unarmed. At the base tier, the ability has a 25% chance of adding +1 damage to an attack and at the max tier, it has a 100% chance of boosting the damage by 2, giving 2 and a half hearts of damage a hit. More info will be added later.
