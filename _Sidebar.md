@@ -8,5 +8,5 @@
 * [Unarmed](https://github.com/Eunoians/McMMOx/wiki/Unarmed)
 * [Mining](https://github.com/Eunoians/Mcmmox/wiki/Mining)
 * [Herbalism](https://github.com/Eunoians/Mcmmox/wiki/Herbalism)
-* [Acrobatics](https://github.com/Eunoians/Mcmmox/wiki/Acrobatics)
+* [~~Acrobatics~~](https://github.com/Eunoians/Mcmmox/wiki/Acrobatics)
 * [Abilities](https://github.com/Eunoians/Mcmmox/wiki/Abilities)
