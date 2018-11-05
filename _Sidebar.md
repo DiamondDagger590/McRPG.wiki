@@ -1,6 +1,7 @@
 # **Navigation**
 * [Install](https://github.com/Eunoians/Mcmmox/wiki/Install)
 * [FAQ](https://github.com/Eunoians/Mcmmox/wiki/FAQ)
+* [API](https://github.com/Eunoians/McMMOx/wiki/API)
 * [Alpha Program](https://github.com/Eunoians/Mcmmox/wiki/Alpha-Version)
 * [Discussion](https://github.com/Eunoians/Mcmmox/wiki/Discussion)
 #### Skills
