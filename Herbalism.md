@@ -2,15 +2,23 @@
 
 Configuration Idea for Diamond Flowers:
 
-Categories:
-  Food:
-    Apple:
-      Chance: 13.5
-      MaxAmount: 3
-      MinAmount: 1
-      Blocks:
-        - 'DIRT'
-
+    Categories:
+      Food:
+        Apple:
+          Chance: 13.5
+          MaxAmount: 3
+          MinAmount: 1
+          Material: APPLE
+          Blocks:
+            - 'DIRT'
+        GoldenCarrot:
+          Chance: .7
+          MaxAmount: 1
+          MinAmount: 1
+          Material: GOLDEN_CARROT
+          Blocks:
+            - 'PODZOL'
+***
 ## XP Gain
 Experience is gained through harvesting crops. Using a hoe will yield more experience. The type of the hoe will also provide yet another bonus, with a golden hoe offering the most experience (1.5* exp).
 
