@@ -1,5 +1,16 @@
 **Herbalism** is an skill that adds various abilities to make the art of crop keeping more interesting.
 
+Configuration Idea for Diamond Flowers:
+
+Categories:
+  Food:
+    Apple:
+      Chance: 13.5
+      MaxAmount: 3
+      MinAmount: 1
+      Blocks:
+        - 'DIRT'
+
 ## XP Gain
 Experience is gained through harvesting crops. Using a hoe will yield more experience. The type of the hoe will also provide yet another bonus, with a golden hoe offering the most experience (1.5* exp).
 
