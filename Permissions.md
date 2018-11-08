@@ -1,7 +1,7 @@
 ## Command Permissions
 Permission Node | Permission Given
 --- | ---
-mcmmo.* | Grants permission to everything. (Different from mcadmin.*)
+mcmmo.* | Grants permission to every mcmmo stub. (Different from mcadmin.*)
 mcmmo.display | Grants permission to use /mcdisplay command
 mcadmin.* | Grants access to all mcadmin perks
 mcadmin.unlink | Allows for admins to unlink chests by breaking them
