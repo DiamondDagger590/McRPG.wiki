@@ -46,3 +46,57 @@ doesPlayerHaveAbilityInLoadout(**UnlockedAbilities** _ability_) | Tests for abil
 doesPlayerHaveActiveAbilityFromSkill(**Skills** _skill_) | Tests to see if the player has an Active abilities from a skill
 doesPlayerHaveActiveAbilityFromSkill(**Skills** _skill_) | If they have an active ability for the skill, return it
 replaceAbility(**UnlockedAbilities** _oldAbility_, **UnlockedAbilities** _newAbility_) | Replace an old ability in the loadout with a new one
+
+## Base Ability
+***
+Method | Result
+--- | ---
+getGenericAbility() | Returns an enum value which can be type-casted into UnlockedAbilities or DefaultAbilities
+isToggled() | Returns true if the player has the ability toggled
+getCurrentTier() | Returns the int for the current tier, if it is 0 then the ability has yet to be unlocked
+isUnlocked() | Returns true if the ability is unlocked. 
+
+## Events
+***
+Event Name | Cause
+--- | ---
+AbilityActivateEvent | Is called when any ability is activated. Event can be type-casted to the specific event
+AbilityAddToLoadoutEvent | Is called when any ability is added to the player loadout
+AbilityRemoveFromLoadoutEvent | Is called when any ability is removed from player's loadout
+AbilityUnlockEvent | Is called when the player unlocks any ability
+AbilityUpgradeEvent | Is called when the player upgrades any ability
+BerserkEvent | Is called when the player activates Berserk
+BlastMiningEvent | Is called when the player activates Blast Mining
+BlastTestEvent | Is a Block Break event called for when Blast Mining breaks a block
+BleedEvent | Is called when a player activates Bleed
+BleedPlusEvent | Is called when a player activates Bleed+
+ChestLinkEvent | Is called when a player links a chest
+CheckUnlinkEvent| Is called when a player unlinks a chest
+DeeperWoundEvent | Is called when a player activates DeeperWound
+DenseImpactEvent | Is called when a player activates DenseImpact
+DiamondFlowersEvent | Is called when a player activates DiamondFlowers
+DisarmEvent | Is called when a player activates Disarm
+DoubleDropEvent | Is called when a player acivates Double Drop
+FakeChestOpenEvent | Used for testing Remote Transfer stuff
+FarmersDietEvent | Is called when a player activates Farmers Diet
+IronArmEvent | Is called when a player activates Iron Arm
+ItsATripleEvent | Is called when a player activates Its A Triple
+MassHarvestEvent | Is called when a player activates Mass Harvest 
+McMMOPlayerExpGainEvent | Is called when a player gains exp
+McMMOPlayerLevelChangeEvent | Is called when a player changes level(s)
+NaturesWrathEvent | Is called when a player activates Natures Wrath
+OreScannerEvent | Is called when a player activates OreScanner
+PansBlessingEvent | Is called when a player activates Pans Blessing
+PreChestLinkEvent | Called before the linking process begins
+PreRageSpikeEvent | Called before the Rage Spike charge
+RageSpikeDamageEvent | _Is called when a player activates Rage Spike_ **Will be changed**
+ReplantingEvent | Is called when a player activates Replanting
+RicherOresEvent | Is called when a player activates Richer Ores
+SerratedStrikesEvent | Is called when a player activates Serrated Strikes
+SmitingFistEvent | Is called when a player activates Smiting Fist
+StickyFingersEvent | Is called when a player activates Sticky Fingers
+SuperBreakerEvent | Is called when a player activates Super Breaker
+TaintedBladeEvent | Is called when a player activates Tainted Blade
+TighterGripEvent | Is called when a player activates Tighter Grip
+TooManyPlantsEvent | Is called when a player activates Too Many Plants
+VampireEvent | Is called when a player activates Vampire
