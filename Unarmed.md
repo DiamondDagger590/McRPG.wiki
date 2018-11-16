@@ -31,7 +31,7 @@ IV | 575 | 5%
 V | 700 | 7.5%
 
 ### Iron Arm
-Iron Arm is an ability that is unlocked early on. This ability has different mechanics than the original in order to counter the frequent complaints against unarmed. At the base tier, the ability has a 25% chance of adding +1 damage to an attack and at the max tier, it has a 100% chance of boosting the damage by 2, giving 2 hearts of damage a hit.
+Iron Arm is a returning ability from the previous Mcmmo. This ability has different mechanics than the original in order to counter the frequent complaints against unarmed. At the base tier, the ability has a 25% chance of adding +1 damage to an attack and at the max tier, it has a 100% chance of boosting the damage by 2, giving 2 hearts of damage a hit.
 
 Tier | Unlock Level | Damage Buff Chance | Damage Buff
 --- | --- | --- | ---
@@ -54,7 +54,7 @@ IV | 775 | 7.5% | +1 | 4 seconds | 180 seconds
 V | 900 | 10% | +2 | 5 seconds | 180 seconds
 
 ## Smiting Fist
-Summon divine power to gain bonus health and have a chance to smite your opponents. This ability is a more tech based ability, showing its strength against other technical fighters. Players utilizing Stealth abilities or Alchemy abilities will be put at a disadvantage by Unarmed users with this ability. At the base tier, this ability gives 2 (for 5 seconds), has a 5% chance of igniting an opponent and to remove invisibility, lasting 3 seconds. At the max tier, the ability gives 4 extra hearts (for 5 seconds), has a 25% chance of igniting an opponent, remove invisibility from target and cleanse yourself of all negative potion effects, lasting 6 seconds. You can not smite an opponent that is already on fire however.
+Summon divine power to gain bonus health and have a chance to smite your opponents. This ability is a more tech based ability, showing its strength against other technical fighters. Players utilizing Stealth abilities or Alchemy abilities will be put at a disadvantage by Unarmed users with this ability. At the base tier, this ability gives Absorption I (for 3 seconds), has a 5% chance of igniting an opponent and to remove invisibility, lasting 5 seconds. At the max tier, the ability gives Absorption II (for 5 seconds), has a 25% chance of igniting an opponent, remove invisibility from target and cleanse yourself of all negative potion effects, lasting 6 seconds. You can not smite an opponent that is already on fire however.
 
 Tier | Unlock Level | Absorption Level | Smite Chance | Smite Duration | Remove Inivis | Remove Debuffs | Ability Duration | Cooldown
 --- | --- | --- | --- | --- | --- | --- | ---- | ---
@@ -65,7 +65,7 @@ IV | 725 | 1 | 20.0% | 5 seconds | true | true | 5 | 160 seconds
 V | 850 | 2 | 25.0% | 5 seconds | true | true | 6 | 160 seconds
 
 ## Dense Impact
-Dense Impact is an ability that gives unarmed users an upperhand against heavily armoured foes. The ability will negate all damage the player deals to a target, instead dealing damage to the opponents armour directly. At the base tier, the ability lasts for 2 seconds and does 1 damage per hit. Upon reaching max tier, the ability lasts for 4 seconds and does 3 damage per hit to armour. More info will be added later.
+Dense Impact is an ability that gives unarmed users an upperhand against heavily armoured foes. The ability will negate all damage the player deals to a target, instead dealing damage to the opponents armour directly. At the base tier, the ability lasts for 2 seconds and does 1 damage per hit. Upon reaching max tier, the ability lasts for 4 seconds and does 3 damage per hit to armour.
 
 Tier | Unlock Level | Armour Damage | Duration | Cooldown
 --- | --- | --- | --- | --- 
