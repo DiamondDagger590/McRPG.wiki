@@ -69,8 +69,8 @@ Dense Impact is an ability that gives unarmed users an upperhand against heavily
 
 Tier | Unlock Level | Armour Damage | Duration | Cooldown
 --- | --- | --- | --- | --- 
-I | 400 | 1 | 2 seconds | 200 seconds
-II | 525 | 1 | 3 seconds | 200 seconds
-III | 650 | 2 | 3 seconds | 200 seconds
-IV | 775 | 2 | 4 seconds | 200 seconds
-V | 900 | 3 | 4 seconds | 200 seconds
+I | 600 | 1 | 2 seconds | 200 seconds
+II | 700 | 1 | 3 seconds | 200 seconds
+III | 800 | 2 | 3 seconds | 200 seconds
+IV | 900 | 2 | 4 seconds | 200 seconds
+V | 1000 | 3 | 4 seconds | 200 seconds
