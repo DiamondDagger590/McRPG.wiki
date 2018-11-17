@@ -43,10 +43,26 @@ V | 1000 | 100.0% | 1/2 Heart
 
 ## Active Unlocked Abilities
 ### Rage Spike
-Rage Spike is an ability that is activated by a player holding down their crouch button for the needed time to charge up the attack. This ability is unlocked by default once a player's swords skill reaches level **300** with the max tier being available at level **600**. After charging, the player then shoots forward, dealing damage and knockback to any other entities that are collided with. Knockback can not be configured simply due to the inaccuracy of calculating vectors due to friction and fall heights. Damage starts at 1 with a 5 second charge time at the first tier, capping at 4 damage and a 1 second charge time once max tier is reached.
+Rage Spike is an ability that is activated by a player holding down their crouch button for the needed time to charge up the attack. After charging, the player then shoots forward, dealing damage and knockback to any other entities that are collided with. Knockback can not be configured simply due to the inaccuracy of calculating vectors due to friction and fall heights. Damage starts at 1 with a 5 second charge time at the first tier, capping at 4 damage and a 1 second charge time once max tier is reached.
+Tier | Unlock Level | Disarm Chance Boost | Damage Buff | Duration | Cooldown
+--- | --- | --- | --- | --- | ---
+I | 400 | 3% | +1 | 2 seconds | 180 seconds
+II | 525 | 5% | +1 | 2 seconds | 180 seconds
+III | 650 | 5% | +1 | 3 seconds | 180 seconds
+IV | 775 | 7.5% | +1 | 4 seconds | 180 seconds
+V | 900 | 10% | +2 | 5 seconds | 180 seconds
+
 
 ## Serrated Strikes
 Bringing back a familiar ability from the original plugin, Serrated Strikes is an ability that has been slightly modified for this version. While it is activated by simply right clicking with the sword and then attacking, no longer does it do an AOE bleed affect nor extra damage. Instead it increases the chance of Bleed being activated by a sizable amount (this includes enemies hit by the *sweeping* effect). The ability is unlocked by default once a player's swords skill reaches level **150** with the max tier being available at level **600**. Each upgrade increases the buff to activation rate as well as the duration of the ability itself. At the first tier, the ability has a mild 5% increase and lasts for 3 seconds, this would give a level 1000 player a 38% chance at inflicting Bleed. Once maxed, this ability gives a generous 20% increase and lasts for 8 seconds giving a level 1000 player a 53% chance at inflicting Bleed. 
+
+Tier | Unlock Level | Charge Time | Damage | Cooldown
+--- | --- | --- | --- | ---
+I | 150 | 5 seconds | 1 | 140 seconds
+II | 300 | 4 seconds | 1 | 140 seconds
+III | 450 | 3 seconds | 2 | 140 seconds
+IV | 550 | 2 seconds | 3 | 140 seconds
+V | 650 | 1 second | 3 | 140 seconds
 
 ## Tainted Blade
 Tainted Blade is an ability that is activated in the same manner as Serrated Strikes. The ability is unlocked by default once a player's swords skill reaches level **600** with the max tier being available at level **900**. This ability gives the user hunger II in exchange for a short buff of resistance and strength. The idea behind this skill is to give up healing while using it in order to get in the last critical shot. More info will be added later.
