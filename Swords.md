@@ -44,8 +44,9 @@ V | 1000 | 100.0% | 1/2 Heart
 ## Active Unlocked Abilities
 ### Rage Spike
 Rage Spike is an ability that is activated by a player holding down their crouch button for the needed time to charge up the attack. After charging, the player then shoots forward, dealing damage and knockback to any other entities that are collided with. Knockback can not be configured simply due to the inaccuracy of calculating vectors due to friction and fall heights. Damage starts at 1 with a 5 second charge time at the first tier, capping at 4 damage and a 1 second charge time once max tier is reached.
-Tier | Unlock Level | Disarm Chance Boost | Damage Buff | Duration | Cooldown
---- | --- | --- | --- | --- | ---
+
+Tier | Unlock Level | Disarm Chance Boost | Damage Buff | Duration | Cooldown 
+--- | --- | --- | --- | --- | --- 
 I | 400 | 3% | +1 | 2 seconds | 180 seconds
 II | 525 | 5% | +1 | 2 seconds | 180 seconds
 III | 650 | 5% | +1 | 3 seconds | 180 seconds
@@ -65,4 +66,12 @@ IV | 550 | 2 seconds | 3 | 140 seconds
 V | 650 | 1 second | 3 | 140 seconds
 
 ## Tainted Blade
-Tainted Blade is an ability that is activated in the same manner as Serrated Strikes. The ability is unlocked by default once a player's swords skill reaches level **600** with the max tier being available at level **900**. This ability gives the user hunger II in exchange for a short buff of resistance and strength. The idea behind this skill is to give up healing while using it in order to get in the last critical shot. More info will be added later.
+Tainted Blade is a new ability that is activated in the same manner as Serrated Strikes. This ability gives the user a large hunger debuff in exchange for a short buff of resistance and strength. This ability is meant for risking it all to get in the last big blow to finish the fight. 
+
+Tier | Unlock Level | Strength Duration | Resistance Duration | Hunger Duration | Cooldown
+--- | --- | --- | --- | --- | --- 
+I | 425 | 5 seconds | 5 seconds | 15 seconds | 160 seconds
+II | 550 | 6 seconds | 6 seconds | 20 seconds | 160 seconds
+III | 675 | 7 seconds | 7 seconds | 30 seconds | 160 seconds
+IV | 800 | 10 seconds | 10 seconds | 45 seconds | 160 seconds
+V | 950 | 15 seconds | 15 seconds | 60 seconds | 160 seconds
