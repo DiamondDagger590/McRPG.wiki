@@ -1,6 +1,5 @@
 **Herbalism** is an skill that adds various abilities to make the art of crop keeping more interesting.
 
-***
 ## XP Gain
 Experience is gained through harvesting crops.
 
