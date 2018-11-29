@@ -5,7 +5,7 @@ Experience is gained through harvesting crops.
 
 ## Default Ability
 ### Too Many Plants
-This ability is usable by everyone regardless of player's level. By default this should max out at the highest Herbalism level; 1000. This ability has a chance at doubling the drops from harvesting a fully grown crop. This caps at 50% at level 1000. More info to be added later
+This ability is usable by everyone regardless of player's level. By default this should max out at the highest Herbalism level; 1000. This ability has a chance at doubling the drops from harvesting a fully grown crop. This caps at 50% at level 1000.
 
 ## Passive Unlocked Abilities
 ### Farmers Diet
