@@ -68,8 +68,6 @@ V | 1000 | 8 blocks | 240 seconds
 ## Ore Scanning
 This active ability is activated by right clicking with a pickaxe and then right clicking again. This will scan a 15 by 15 by 15 area around the player (at max tier) and send the player a message containing information as to how many ores there are of each type in that area. If any gold, emerald, or diamonds are found, it will point the player to the first found instance of the rarest ore. 
 
-[[https://proxy.spigotmc.org/5d1fbb6cb7e93db69c52e44d63ca58e977e80c9e?url=http%3A%2F%2Feunoians.cyr1en.com%2FDiamondDagger%2Fimages%2Forescanner.gif]]
-
 Tier | Unlock Level | Radius | Cooldown
 --- | --- | --- | --- 
 I | 350 | 7 blocks | 240 seconds
@@ -77,3 +75,8 @@ II | 475 | 9 blocks | 240 seconds
 III | 600 | 10 blocks | 240 seconds
 IV | 725 | 12 blocks | 240 seconds
 V | 850 | 15 blocks | 240 seconds
+
+<details><summary>Ore Scanning Gif</summary>
+
+[[https://proxy.spigotmc.org/5d1fbb6cb7e93db69c52e44d63ca58e977e80c9e?url=http%3A%2F%2Feunoians.cyr1en.com%2FDiamondDagger%2Fimages%2Forescanner.gif]]
+</details>
