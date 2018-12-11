@@ -1,7 +1,7 @@
 Command Usage | Command Result
 --- | ---
-/mcmmo, /mcrpg | Brings up the main mcmmox menu
-/mcmmo reload, /mcrpg reload | Reloads mcmmox files
+/mcmmo, /mcrpg | Brings up the main mcrpg menu
+/mcmmo reload, /mcrpg reload | Reloads mcrpg files
 /mcdisplay {skill} | Displays skill information using the players display preference
 /mcadmin give abilitypoints {player} {amount} | Gives player the specified amount of ability points
 /mcadmin give exp {player} {amount} {skill} | Gives the player the specified amount of exp into the specified skill
