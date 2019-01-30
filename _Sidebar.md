@@ -9,6 +9,7 @@
 #### Skills
 * [Swords](https://github.com/Eunoians/Mcmmox/wiki/Swords)
 * [Unarmed](https://github.com/Eunoians/McMMOx/wiki/Unarmed)
+* [Archery](https://github.com/Eunoians/McRPG/wiki/Archery)
 * [Mining](https://github.com/Eunoians/Mcmmox/wiki/Mining)
 * [Herbalism](https://github.com/Eunoians/Mcmmox/wiki/Herbalism)
 * [~~Acrobatics~~](https://github.com/Eunoians/Mcmmox/wiki/Acrobatics)
