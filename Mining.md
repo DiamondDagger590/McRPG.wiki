@@ -78,5 +78,5 @@ V | 850 | 15 blocks | 240 seconds
 
 <details><summary>Ore Scanning Gif</summary>
 
-[[eunoians.cyr1en.com/DiamondDagger/images/orescanner.gif]]
+[[https://eunoians.cyr1en.com/DiamondDagger/images/orescanner.gif]]
 </details>
