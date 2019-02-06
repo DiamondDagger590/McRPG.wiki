@@ -65,6 +65,11 @@ III | 800 | 6 blocks | 240 seconds
 IV | 900 | 7 blocks | 240 seconds
 V | 1000 | 8 blocks | 240 seconds
 
+<details><summary>Blast Mining Gif</summary>
+
+[[https://eunoians.cyr1en.com/DiamondDagger/images/blastmining.gif]]
+</details>
+
 ## Ore Scanning
 This active ability is activated by right clicking with a pickaxe and then right clicking again. This will scan a 15 by 15 by 15 area around the player (at max tier) and send the player a message containing information as to how many ores there are of each type in that area. If any gold, emerald, or diamonds are found, it will point the player to the first found instance of the rarest ore. 
 
