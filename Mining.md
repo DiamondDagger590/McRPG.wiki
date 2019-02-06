@@ -66,7 +66,6 @@ IV | 900 | 7 blocks | 240 seconds
 V | 1000 | 8 blocks | 240 seconds
 
 <details><summary>Blast Mining Gif</summary>
-
 [[https://eunoians.cyr1en.com/DiamondDagger/images/blastmining.gif]]
 </details>
 
