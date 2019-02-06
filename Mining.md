@@ -78,5 +78,5 @@ V | 850 | 15 blocks | 240 seconds
 
 <details><summary>Ore Scanning Gif</summary>
 
-[[https://proxy.spigotmc.org/5d1fbb6cb7e93db69c52e44d63ca58e977e80c9e?url=http%3A%2F%2Feunoians.cyr1en.com%2FDiamondDagger%2Fimages%2Forescanner.gif]]
+[[eunoians.cyr1en.com/DiamondDagger/images/orescanner.gif]]
 </details>
