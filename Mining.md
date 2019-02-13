@@ -54,7 +54,7 @@ III | 600 | 10.0% | 5 seconds | 180 seconds
 IV | 800 | 15.0% | 5 seconds | 180 seconds
 V | 1000 | 20.0% | 8 seconds | 180 seconds
 
-## Blast Mining
+### Blast Mining
 This active ability is activated in a bit of a unique way. A player must first right click with a pickaxe, and then during the 5 second *ready* time, they must right click with a piece of TNT too. This will consume the TNT and break all of the blocks in the surrounding area as if the player had mined them. Upgrading this ability will increase the range from a 4 by 4 by 4 square surrounding the block a player is standing on to an 8 by 8 by 8 block square. 
 
 Tier | Unlock Level | Radius | Cooldown
@@ -69,7 +69,7 @@ V | 1000 | 8 blocks | 240 seconds
 [[https://eunoians.cyr1en.com/DiamondDagger/images/blastmining.gif]]
 </details>
 
-## Ore Scanning
+### Ore Scanning
 This active ability is activated by right clicking with a pickaxe and then right clicking again. This will scan a 15 by 15 by 15 area around the player (at max tier) and send the player a message containing information as to how many ores there are of each type in that area. If any gold, emerald, or diamonds are found, it will point the player to the first found instance of the rarest ore. 
 
 Tier | Unlock Level | Radius | Cooldown
