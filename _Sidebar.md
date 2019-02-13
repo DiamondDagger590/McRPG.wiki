@@ -12,5 +12,6 @@
 * [Archery](https://github.com/Eunoians/McRPG/wiki/Archery)
 * [Mining](https://github.com/Eunoians/Mcmmox/wiki/Mining)
 * [Herbalism](https://github.com/Eunoians/Mcmmox/wiki/Herbalism)
+* [Woodcutting](https://github.com/Eunoians/Mcmmox/wiki/Woodcutting)
 * [~~Acrobatics~~](https://github.com/Eunoians/Mcmmox/wiki/Acrobatics)
 * [Abilities](https://github.com/Eunoians/Mcmmox/wiki/Abilities)
