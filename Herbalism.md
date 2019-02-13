@@ -21,8 +21,8 @@ Replanting is an ability that has a chance at replanting crops after harvesting 
 ### Mass Harvest
 Mass Harvest is an ability that is activated by right clicking with a hoe and then harvesting a crop. This will harvest all fully grown crops in an upgradable radius and replant them. At the first tier, this area is a 3 by 3 square around the player with it being upgradable to a 19 by 19 diameter square. More info will be added later
 
-## Natures Wrath
+### Natures Wrath
 This ability allows players to consume a flower instantly for a 3 second buff at the expense of half a hunger bar. This can be used until the player has lost 3 full hunger bars. At the base tier, only one flower is edible, the blue orchid. This offers a speed buff for the 3 second duration. Once reaching the fourth tier, all flowers are unlocked. Rose for strength, dandelion for haste, orchid for speed and lilac for resistance. At the last tier, the ability increases the tier of the potion effect. ex) Strength II. More info will be added later.
 
-## Pan's Blessing
+### Pan's Blessing
 This ability has a slightly complex activation sequence. A player must right click with a hoe then bone meal a crop. This will then instantly grow all crops in an upgradable radius to their max state. At the first tier, this area is a 3 by 3 square around the player with it being upgradable to a 19 by 19 diameter square. More info will be added later
