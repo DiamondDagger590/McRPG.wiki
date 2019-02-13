@@ -54,7 +54,7 @@ IV | 775 | 7.5% | +1 | 4 seconds | 180 seconds
 V | 900 | 10% | +2 | 5 seconds | 180 seconds
 
 
-## Serrated Strikes
+### Serrated Strikes
 Bringing back a familiar ability from the original plugin, Serrated Strikes is an ability that has been slightly modified for this version. While it is activated by simply right clicking with the sword and then attacking, no longer does it do an AOE bleed affect nor extra damage. Instead it increases the chance of Bleed being activated by a sizable amount (this includes enemies hit by the *sweeping* effect). The ability is unlocked by default once a player's swords skill reaches level **150** with the max tier being available at level **600**. Each upgrade increases the buff to activation rate as well as the duration of the ability itself. At the first tier, the ability has a mild 5% increase and lasts for 3 seconds, this would give a level 1000 player a 38% chance at inflicting Bleed. Once maxed, this ability gives a generous 20% increase and lasts for 8 seconds giving a level 1000 player a 53% chance at inflicting Bleed. 
 
 Tier | Unlock Level | Charge Time | Damage | Cooldown
@@ -65,7 +65,7 @@ III | 450 | 3 seconds | 2 | 140 seconds
 IV | 550 | 2 seconds | 3 | 140 seconds
 V | 650 | 1 second | 3 | 140 seconds
 
-## Tainted Blade
+### Tainted Blade
 Tainted Blade is a new ability that is activated in the same manner as Serrated Strikes. This ability gives the user a large hunger debuff in exchange for a short buff of resistance and strength. This ability is meant for risking it all to get in the last big blow to finish the fight. 
 
 Tier | Unlock Level | Strength Duration | Resistance Duration | Hunger Duration | Cooldown
