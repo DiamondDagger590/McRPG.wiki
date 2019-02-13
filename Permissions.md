@@ -20,6 +20,7 @@ mcadmin.view.swords | Grants access to View command for Swords skill
 mcadmin.view.herbalism | Grants access to View command for Herbalism skill
 mcadmin.view.unarmed | Grants access to View command for Unarmed skill
 mcadmin.view.mining | Grants access to View command for Mining skill
+mcadmin.view.archery| Grants access to View command for Archery skill
 mcadmin.cooldown.* | Grants access to all Cooldown sub commands
 mcadmin.cooldown.set | Grants access to Set cooldown command
 mcadmin.cooldown.remove | Grants access to Remove cooldown command
@@ -102,3 +103,19 @@ mcrpg.herbalism.use.farmersdiet | Grants access to use Farmers Diet ability
 mcrpg.herbalism.use.massharvest | Grants access to use Mass Harvest ability
 mcrpg.herbalism.use.pansblessing | Grants access to use Pans Blessing ability
 mcrpg.herbalism.use.natureswrath | Grants access to use Natures Wrath ability
+mcrpg.archery.* | Grants access to all archery features
+mcrpg.archery.unlock.* | Grants access to unlocking archery abilities
+mcrpg.archery.unlock.puncture | Grants access to unlocking Puncture ability
+mcrpg.archery.unlock.tippedarrows | Grants access to unlocking Tipped Arrows ability
+mcrpg.archery.unlock.combo | Grants access to unlocking Combo ability
+mcrpg.archery.unlock.blessingofartemis | Grants access to unlocking Blessing of Artemis ability
+mcrpg.archery.unlock.blessingofapollo| Grants access to unlocking Blessing of Apollo ability
+mcrpg.archery.unlock.curseofhades| Grants access to unlocking Curse of Hades ability
+mcrpg.archery.level | Grants access to leveling archery
+mcrpg.archery.use.* | Grants access to using archery abilities
+mcrpg.archery.use.puncture | Grants access to use Puncture ability
+mcrpg.archery.use.tippedarrows | Grants access to use Tipped Arrows ability
+mcrpg.archery.use.combo | Grants access to use Combo ability
+mcrpg.archery.use.blessingofartemis | Grants access to use Blessing of Artemis ability
+mcrpg.archery.use.blessingofapollo| Grants access to use Blessing of Apollo ability
+mcrpg.archery.use.curseofhades| Grants access to use Curse of Hades ability
