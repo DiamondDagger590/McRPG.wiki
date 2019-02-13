@@ -21,8 +21,8 @@ Prevents hunger from going below a certain hunger level while in a forest. More 
 ### Temporal Harvest
 Ready your axe and break a sapling to harvest wood, leaves, saplings and apples from the saplings future. More info will be added later.
 
-## Hesperides Apples
+### Hesperides Apples
 Eat an apple or a golden unenchanted apple to gain a short random potion effect. More info will be added later.
 
-## Demeters Shrine
+### Demeters Shrine
 Demeters Shrine allows player to construct a shrine of leaves surrounding water. By tossing in a gold block you will gain a 1-5% exp boost for mcrpg skills that are collection based, ie) mining, herbalism etc. This will last 5 minutes and have a cooldown of 15 minutes. More info will be added later.
