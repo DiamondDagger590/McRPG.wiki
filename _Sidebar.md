@@ -14,6 +14,6 @@
 * [Herbalism](https://github.com/Eunoians/Mcmmox/wiki/Herbalism)
 * [Woodcutting](https://github.com/Eunoians/Mcmmox/wiki/Woodcutting)
 * [Fitness?](https://github.com/Eunoians/McRPG/wiki/Fitness-(calisthenics%3F%3F))
-* [Alchemy] (https://github.com/Eunoians/McRPG/wiki/Alchemy)
+* [Alchemy](https://github.com/Eunoians/McRPG/wiki/Alchemy)
 * [~~Acrobatics~~](https://github.com/Eunoians/Mcmmox/wiki/Acrobatics)
 * [Abilities](https://github.com/Eunoians/Mcmmox/wiki/Abilities)
