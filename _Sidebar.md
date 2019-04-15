@@ -19,3 +19,4 @@
 * [Abilities](https://github.com/Eunoians/Mcmmox/wiki/Abilities)
 ### Misc
 * [Skill Books](https://github.com/Eunoians/McRPG/wiki/Skill-Books)
+* [Poseidon's Guardian](https://github.com/Eunoians/McRPG/wiki/Poseidon's-Guardian)
