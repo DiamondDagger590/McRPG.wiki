@@ -18,3 +18,4 @@
 * [~~Acrobatics~~](https://github.com/Eunoians/Mcmmox/wiki/Acrobatics)
 * [Abilities](https://github.com/Eunoians/Mcmmox/wiki/Abilities)
 ### Misc
+* [Skill Books](https://github.com/Eunoians/McRPG/wiki/Skill-Books)
