@@ -14,19 +14,19 @@ Bleed+ is a Bleed modifier that increases the amount of damage dealt by the defa
 Tier | Unlock Level | Activation Chance | Bleed Damage Buff
 --- | --- | --- | ---
 I | 50 | 15% | 1
-II | 175 | 17.5% | 1
-III | 300 | 22.5% | 1
-IV | 425 | 30.0% | 1
-V | 600 | 40.0% | 1
+II | 125 | 17.5% | 1
+III | 250 | 22.5% | 1
+IV | 375 | 30.0% | 1
+V | 500 | 40.0% | 1
 
 ### Deeper Wound
 Deeper Wound is a Bleed modifier that increases the duration of the Bleed affect. This ability is one of the most powerful modifiers, however it does not boast a 100% activation rate. Every tier upgrade will upgrade the activation rate and/or the duration boost. By default, a Tier I Deeper Wound has a 33.3% chance of giving 2 extra seconds to Bleed. At the max tier, this has a 60% chance of extending the duration by 7 seconds, making it a very punishing ability when combined with Bleed+.
 
 Tier | Unlock Level | Activation Chance | Bleed Duration Buff
 --- | --- | --- | ---
-I | 250 | 33.3% | 2 seconds
-II | 350 | 40.0% | 2 seconds
-III | 450 | 45.0% | 3 seconds
+I | 150 | 33.3% | 2 seconds
+II | 275 | 40.0% | 2 seconds
+III | 425 | 45.0% | 3 seconds
 IV | 575 | 50.0% | 5 seconds
 V | 700 | 60.0% | 7 seconds
 
@@ -35,11 +35,11 @@ Vampire is a Bleed modifier that restores health to the player who inflicted the
 
 Tier | Unlock Level | Activation Chance | Health Healed
 --- | --- | --- | ---
-I | 400| 50.0% | 1/2 Heart
-II | 550 | 60.0% | 1/2 Heart
-III | 700 | 70.0% | 1/2 Heart
-IV | 850 | 80.0% | 1/2 Heart
-V | 1000 | 100.0% | 1/2 Heart
+I | 250 | 50.0% | 1/2 Heart
+II | 400 | 60.0% | 1/2 Heart
+III | 650 | 70.0% | 1/2 Heart
+IV | 700 | 80.0% | 1/2 Heart
+V | 850 | 100.0% | 1/2 Heart
 
 ## Active Unlocked Abilities
 ### Rage Spike
@@ -47,11 +47,11 @@ Rage Spike is an ability that is activated by a player holding down their crouch
 
 Tier | Unlock Level | Disarm Chance Boost | Damage Buff | Duration | Cooldown 
 --- | --- | --- | --- | --- | --- 
-I | 400 | 3% | +1 | 2 seconds | 180 seconds
-II | 525 | 5% | +1 | 2 seconds | 180 seconds
-III | 650 | 5% | +1 | 3 seconds | 180 seconds
-IV | 775 | 7.5% | +1 | 4 seconds | 180 seconds
-V | 900 | 10% | +2 | 5 seconds | 180 seconds
+I | 100 | 3% | +1 | 2 seconds | 180 seconds
+II | 225 | 5% | +1 | 2 seconds | 180 seconds
+III | 350 | 5% | +1 | 3 seconds | 180 seconds
+IV | 500 | 7.5% | +1 | 4 seconds | 180 seconds
+V | 650 | 10% | +2 | 5 seconds | 180 seconds
 
 
 ### Serrated Strikes
@@ -59,19 +59,19 @@ Bringing back a familiar ability from the original plugin, Serrated Strikes is a
 
 Tier | Unlock Level | Charge Time | Damage | Cooldown
 --- | --- | --- | --- | ---
-I | 150 | 5 seconds | 1 | 140 seconds
-II | 300 | 4 seconds | 1 | 140 seconds
-III | 450 | 3 seconds | 2 | 140 seconds
-IV | 550 | 2 seconds | 3 | 140 seconds
-V | 650 | 1 second | 3 | 140 seconds
+I | 200 | 5 seconds | 1 | 140 seconds
+II | 350 | 4 seconds | 1 | 140 seconds
+III | 500 | 3 seconds | 2 | 140 seconds
+IV | 650 | 2 seconds | 3 | 140 seconds
+V | 800 | 1 second | 3 | 140 seconds
 
 ### Tainted Blade
 Tainted Blade is a new ability that is activated in the same manner as Serrated Strikes. This ability gives the user a large hunger debuff in exchange for a short buff of resistance and strength. This ability is meant for risking it all to get in the last big blow to finish the fight. 
 
 Tier | Unlock Level | Strength Duration | Resistance Duration | Hunger Duration | Cooldown
 --- | --- | --- | --- | --- | --- 
-I | 425 | 5 seconds | 5 seconds | 15 seconds | 160 seconds
-II | 550 | 6 seconds | 6 seconds | 20 seconds | 160 seconds
-III | 675 | 7 seconds | 7 seconds | 30 seconds | 160 seconds
-IV | 800 | 10 seconds | 10 seconds | 45 seconds | 160 seconds
-V | 950 | 15 seconds | 15 seconds | 60 seconds | 160 seconds
+I | 300 | 5 seconds | 5 seconds | 15 seconds | 160 seconds
+II | 475 | 6 seconds | 6 seconds | 20 seconds | 160 seconds
+III | 650 | 7 seconds | 7 seconds | 30 seconds | 160 seconds
+IV | 825 | 10 seconds | 10 seconds | 45 seconds | 160 seconds
+V | 1000 | 15 seconds | 15 seconds | 60 seconds | 160 seconds
