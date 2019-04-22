@@ -21,6 +21,7 @@ mcadmin.view.herbalism | Grants access to View command for Herbalism skill
 mcadmin.view.unarmed | Grants access to View command for Unarmed skill
 mcadmin.view.mining | Grants access to View command for Mining skill
 mcadmin.view.archery| Grants access to View command for Archery skill
+mcadmin.view.woodcutting| Grants access to View command for Woodcutting skill
 mcadmin.cooldown.* | Grants access to all Cooldown sub commands
 mcadmin.cooldown.set | Grants access to Set cooldown command
 mcadmin.cooldown.remove | Grants access to Remove cooldown command
@@ -34,88 +35,106 @@ mcadmin.reset.player | Grants access to Reset player command
 ### **Ability or leveling settings must be enabled to require permissions. By default these aren't used**
 Permission Node | Permission Given
 --- | ---
-mcrpg.* | Grants access to all mcrpg permissions
-mcrpg.swords.* | Grants access to all swords features
-mcrpg.swords.unlock.* | Grants access to unlocking swords abilities
-mcrpg.swords.unlock.bleed+ | Grants access to unlocking Bleed+ ability
-mcrpg.swords.unlock.deeperwound | Grants access to unlocking Deeper Wound ability
-mcrpg.swords.unlock.vampire | Grants access to unlocking Vampire ability
-mcrpg.swords.unlock.ragespike | Grants access to unlocking Rage Spike ability
-mcrpg.swords.unlock.serratedstrikes | Grants access to unlocking Serrated Strikes ability
-mcrpg.swords.unlock.taintedblade | Grants access to unlocking Tainted Blade ability
-mcrpg.swords.level | Grants access to leveling swords
-mcrpg.swords.use.* | Grants access to use swords abilities
-mcrpg.swords.use.bleed | Grants access to use Bleed ability
-mcrpg.swords.use.bleed+ | Grants access to use Bleed+ ability
-mcrpg.swords.use.deeperwound | Grants access to use Deeper Wound ability
-mcrpg.swords.use.vampire | Grants access to use Vampire ability
-mcrpg.swords.use.ragespike | Grants access to use Rage Spike ability
-mcrpg.swords.use.serratedstrikes | Grants access to use Serrated Strikes ability
-mcrpg.swords.use.taintedblade | Grants access to use Tainted Blade ability
-mcrpg.mining.* | Grants access to all mining features
-mcrpg.mining.unlock.* | Grants access to unlocking mining abilities
-mcrpg.mining.unlock.richerores | Grants access to unlocking Richer Ores ability
-mcrpg.mining.unlock.remotetransfer | Grants access to unlocking Remote Transfer ability
-mcrpg.mining.unlock.itsatriple | Grants access to unlocking Its A Triple ability
-mcrpg.mining.unlock.superbreaker | Grants access to unlocking Super Breaker ability
-mcrpg.mining.unlock.orescanner | Grants access to unlocking Ore Scanner ability
-mcrpg.mining.unlock.blastmining| Grants access to unlocking Blast Mining ability
-mcrpg.mining.level | Grants access to leveling mining
-mcrpg.mining.use.* | Grants access to using mining abilities
-mcrpg.mining.use.doubledrops | Grants access to use Double Drops ability
-mcrpg.mining.use.richerores | Grants access to use Richer Ores ability
-mcrpg.mining.use.remotetransfer | Grants access to use Remote Transfer ability
-mcrpg.mining.use.itsatriple | Grants access to use Its A Triple ability
-mcrpg.mining.use.superbreaker | Grants access to use Super Breaker ability
-mcrpg.mining.use.orescanner | Grants access to use Ore Scanner ability
-mcrpg.mining.use.blastmining| Grants access to use Blast Mining ability
-mcrpg.unarmed.* | Grants access to all unarmed features
-mcrpg.unarmed.unlock.* | Grants access to unlocking unarmed abilities
-mcrpg.unarmed.unlock.tightergrip | Grants access to unlocking Tighter Grip ability
-mcrpg.unarmed.unlock.disarm | Grants access to unlocking Disarm ability
-mcrpg.unarmed.unlock.ironarm | Grants access to unlocking Iron Arm ability
-mcrpg.unarmed.unlock.berserk | Grants access to unlocking Mass Harvest ability
-mcrpg.unarmed.unlock.smitingfist | Grants access to unlocking Smiting Fist ability
-mcrpg.unarmed.unlock.denseimpact | Grants access to unlocking Dense Impact ability
-mcrpg.unarmed.level | Grants access to leveling unarmed
-mcrpg.unarmed.use.* | Grants access to using unarmed abilities
-mcrpg.unarmed.use.tightergrip | Grants access to unlocking Tighter Grip ability
-mcrpg.unarmed.use.stickyfingers | Grants access to use Sticky Fingers ability
-mcrpg.unarmed.use.disarm | Grants access to use Disarm ability
-mcrpg.unarmed.use.ironarm | Grants access to use Iron Arm ability
-mcrpg.unarmed.use.berserk | Grants access to use Mass Harvest ability
-mcrpg.unarmed.use.smitingfist | Grants access to use Smiting Fist ability
-mcrpg.unarmed.use.denseimpact | Grants access to use Dense Impact ability
-mcrpg.herbalism.* | Grants access to all herbalism features
-mcrpg.herbalism.unlock.* | Grants access to unlocking herbalism abilities
-mcrpg.herbalism.unlock.replanting | Grants access to unlocking Replanting ability
-mcrpg.herbalism.unlock.diamondflowers | Grants access to unlocking Diamond Flowers ability
-mcrpg.herbalism.unlock.farmersdiet | Grants access to unlocking Farmers Diet ability
-mcrpg.herbalism.unlock.massharvest | Grants access to unlocking Mass Harvest ability
-mcrpg.herbalism.unlock.pansblessing | Grants access to unlocking Pans Blessing ability
-mcrpg.herbalism.unlock.natureswrath | Grants access to unlocking Natures Wrath ability
-mcrpg.herbalism.level | Grants access to leveling herbalism
-mcrpg.herbalism.use.* | Grants access to using herbalism abilities
-mcrpg.herbalism.use.toomanyplants | Grants access to use Too Many Plants ability
-mcrpg.herbalism.use.replanting | Grants access to use Replanting ability
-mcrpg.herbalism.use.diamondflowers | Grants access to use Diamond Flowers ability
-mcrpg.herbalism.use.farmersdiet | Grants access to use Farmers Diet ability
-mcrpg.herbalism.use.massharvest | Grants access to use Mass Harvest ability
-mcrpg.herbalism.use.pansblessing | Grants access to use Pans Blessing ability
-mcrpg.herbalism.use.natureswrath | Grants access to use Natures Wrath ability
-mcrpg.archery.* | Grants access to all archery features
-mcrpg.archery.unlock.* | Grants access to unlocking archery abilities
-mcrpg.archery.unlock.puncture | Grants access to unlocking Puncture ability
-mcrpg.archery.unlock.tippedarrows | Grants access to unlocking Tipped Arrows ability
-mcrpg.archery.unlock.combo | Grants access to unlocking Combo ability
-mcrpg.archery.unlock.blessingofartemis | Grants access to unlocking Blessing of Artemis ability
-mcrpg.archery.unlock.blessingofapollo| Grants access to unlocking Blessing of Apollo ability
-mcrpg.archery.unlock.curseofhades| Grants access to unlocking Curse of Hades ability
-mcrpg.archery.level | Grants access to leveling archery
-mcrpg.archery.use.* | Grants access to using archery abilities
-mcrpg.archery.use.puncture | Grants access to use Puncture ability
-mcrpg.archery.use.tippedarrows | Grants access to use Tipped Arrows ability
-mcrpg.archery.use.combo | Grants access to use Combo ability
-mcrpg.archery.use.blessingofartemis | Grants access to use Blessing of Artemis ability
-mcrpg.archery.use.blessingofapollo| Grants access to use Blessing of Apollo ability
-mcrpg.archery.use.curseofhades| Grants access to use Curse of Hades ability
+mcrpg.* | Grants access to all McRPG permissions
+mcrpg.swords.* | Grants access to all Swprd features
+mcrpg.swords.unlock.* | Grants access to unlock all Swords abilities
+mcrpg.swords.unlock.bleed+ | Grants access to unlock Bleed+
+mcrpg.swords.unlock.deeperwound | Grants access to unlock Deeper Wound
+mcrpg.swords.unlock.vampire | Grants access to unlock Vampire
+mcrpg.swords.unlock.ragespike | Grants access to unlock Rage Spike
+mcrpg.swords.unlock.serratedstrikes | Grants access to unlock Serrated Strikes
+mcrpg.swords.unlock.taintedblade | Grants access to unlock Tainted Blade
+mcrpg.swords.level | Grants access to leveling Swords
+mcrpg.swords.use.* | Grants access to use all Swords abilities
+mcrpg.swords.use.bleed | Grants access to use Bleed
+mcrpg.swords.use.bleed+ | Grants access to use Bleed+
+mcrpg.swords.use.deeperwound | Grants access to use Deeper Wound
+mcrpg.swords.use.vampire | Grants access to use Vampire
+mcrpg.swords.use.ragespike | Grants access to use Rage Spike
+mcrpg.swords.use.serratedstrikes | Grants access to use Serrated Strikes
+mcrpg.swords.use.taintedblade | Grants access to use Tainted Blade
+mcrpg.mining.* | Grants access to all Mining features
+mcrpg.mining.unlock.* | Grants access to unlock all Mining abilities
+mcrpg.mining.unlock.richerores | Grants access to unlock Richer Ores
+mcrpg.mining.unlock.remotetransfer | Grants access to unlock Remote Transfer
+mcrpg.mining.unlock.itsatriple | Grants access to unlock Its A Triple
+mcrpg.mining.unlock.superbreaker | Grants access to unlock Super Breaker
+mcrpg.mining.unlock.orescanner | Grants access to unlock Ore Scanner
+mcrpg.mining.unlock.blastmining| Grants access to unlock Blast Mining
+mcrpg.mining.level | Grants access to leveling Mining
+mcrpg.mining.use.* | Grants access to use all Mining abilities
+mcrpg.mining.use.doubledrops | Grants access to use Double Drops
+mcrpg.mining.use.richerores | Grants access to use Richer Ores
+mcrpg.mining.use.remotetransfer | Grants access to use Remote Transfer
+mcrpg.mining.use.itsatriple | Grants access to use Its A Triple
+mcrpg.mining.use.superbreaker | Grants access to use Super Breaker
+mcrpg.mining.use.orescanner | Grants access to use Ore Scanner
+mcrpg.mining.use.blastmining| Grants access to use Blast Mining
+mcrpg.unarmed.* | Grants access to all Unarmed features
+mcrpg.unarmed.unlock.* | Grants access to unlock all Unarmed abilities
+mcrpg.unarmed.unlock.tightergrip | Grants access to unlock Tighter Grip
+mcrpg.unarmed.unlock.disarm | Grants access to unlock Disarm
+mcrpg.unarmed.unlock.ironarm | Grants access to unlock Iron Arm
+mcrpg.unarmed.unlock.berserk | Grants access to unlock Mass Harvest
+mcrpg.unarmed.unlock.smitingfist | Grants access to unlock Smiting Fist
+mcrpg.unarmed.unlock.denseimpact | Grants access to unlock Dense Impact
+mcrpg.unarmed.level | Grants access to leveling Unarmed
+mcrpg.unarmed.use.* | Grants access to use all Unarmed abilities
+mcrpg.unarmed.use.tightergrip | Grants access to unlocking Tighter Grip
+mcrpg.unarmed.use.stickyfingers | Grants access to use Sticky Fingers
+mcrpg.unarmed.use.disarm | Grants access to use Disarm
+mcrpg.unarmed.use.ironarm | Grants access to use Iron Arm
+mcrpg.unarmed.use.berserk | Grants access to use Mass Harvest
+mcrpg.unarmed.use.smitingfist | Grants access to use Smiting Fist
+mcrpg.unarmed.use.denseimpact | Grants access to use Dense Impact
+mcrpg.herbalism.* | Grants access to all Herbalism features
+mcrpg.herbalism.unlock.* | Grants access to unlock all Herbalism abilities
+mcrpg.herbalism.unlock.replanting | Grants access to unlock Replanting
+mcrpg.herbalism.unlock.diamondflowers | Grants access to unlock Diamond Flowers
+mcrpg.herbalism.unlock.farmersdiet | Grants access to unlock Farmers Diet
+mcrpg.herbalism.unlock.massharvest | Grants access to unlock Mass Harvest
+mcrpg.herbalism.unlock.pansblessing | Grants access to unlock Pans Blessing
+mcrpg.herbalism.unlock.natureswrath | Grants access to unlock Natures Wrath
+mcrpg.herbalism.level | Grants access to leveling Herbalism
+mcrpg.herbalism.use.* | Grants access to use all Herbalism abilities
+mcrpg.herbalism.use.toomanyplants | Grants access to use Too Many Plants
+mcrpg.herbalism.use.replanting | Grants access to use Replanting
+mcrpg.herbalism.use.diamondflowers | Grants access to use Diamond Flowers
+mcrpg.herbalism.use.farmersdiet | Grants access to use Farmers Diet
+mcrpg.herbalism.use.massharvest | Grants access to use Mass Harvest
+mcrpg.herbalism.use.pansblessing | Grants access to use Pans Blessing
+mcrpg.herbalism.use.natureswrath | Grants access to use Natures Wrath
+mcrpg.archery.* | Grants access to all Archery features
+mcrpg.archery.unlock.* | Grants access to unlocking all Archery abilities
+mcrpg.archery.unlock.puncture | Grants access to unlock Puncture
+mcrpg.archery.unlock.tippedarrows | Grants access to unlock Tipped Arrows
+mcrpg.archery.unlock.combo | Grants access to unlock Combo
+mcrpg.archery.unlock.blessingofartemis | Grants access to unlock Blessing of Artemis
+mcrpg.archery.unlock.blessingofapollo| Grants access to unlock Blessing of Apollo
+mcrpg.archery.unlock.curseofhades| Grants access to unlock Curse of Hades
+mcrpg.archery.level | Grants access to leveling Archery
+mcrpg.archery.use.* | Grants access to use all Archery abilities
+mcrpg.archery.use.daze | Grants access to use Daze
+mcrpg.archery.use.puncture | Grants access to use Puncture
+mcrpg.archery.use.tippedarrows | Grants access to use Tipped Arrows
+mcrpg.archery.use.combo | Grants access to use Combo
+mcrpg.archery.use.blessingofartemis | Grants access to use Blessing of Artemis
+mcrpg.archery.use.blessingofapollo| Grants access to use Blessing of Apollo
+mcrpg.archery.use.curseofhades| Grants access to use Curse of Hades
+mcrpg.woodcutting.* | Grants access to all Woodcutting features
+mcrpg.woodcutting.unlock.* | Grants access to unlocking all Woodcutting abilities
+mcrpg.woodcutting.unlock.heavyswing | Grants access to unlock Heavy Swing
+mcrpg.woodcutting.unlock.dryadsgift | Grants access to unlock Dryads Gift
+mcrpg.woodcutting.unlock.nymphsvitality| Grants access to unlock Nymphs Vitality
+mcrpg.woodcutting.unlock.temporalharvest | Grants access to unlock Temporal Harvest
+mcrpg.woodcutting.unlock.hesperidesapples| Grants access to unlock Hesperides Apples
+mcrpg.woodcutting.unlock.demetersshrine | Grants access to unlock Demeters Shrine
+mcrpg.woodcutting.level | Grants access to leveling Woodcutting
+mcrpg.woodcutting.use.* | Grants access to use all  Woodcutting abilities
+mcrpg.woodcutting.use.extralumber | Grants access to use Extra Lumber
+mcrpg.woodcutting.use.heavyswing | Grants access to use Heavy Swing
+mcrpg.woodcutting.use.dryadsgift | Grants access to use Dryads Gift
+mcrpg.woodcutting.use.nymphsvitality | Grants access to use Nymphs Vitality
+mcrpg.woodcutting.use.temporalharvest | Grants access to use Temporal Harvest
+mcrpg.woodcutting.use.hesperidesapples | Grants access to use Hesperides Apples
+mcrpg.woodcutting.use.demetersshrine | Grants access to use Demeters Shrine
