@@ -20,7 +20,9 @@ Have a chance to negate damage from melee weapons.
 ### Iron Muscles 
 Weapons have a chance to lose additional durability when striking you.
 
+### Runners Diet
+When running, have a chance to negate hunger loss.
+
 ## Active Unlocked Abilities
 ### Divine Escape
 If you have a bed location, on death you will instead be teleported to your bed at full health. In return you will receive additional damage for the next 30 minutes and you will have a large debuff to earned mcrpg experience for that time as well. 
-
