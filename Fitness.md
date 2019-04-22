@@ -4,24 +4,27 @@
 Experience is gained through falling, running, or taking damage. Still under design
 
 ## Default Ability
-### Roll
-This ability is usable by everyone regardless of player's level.This ability should decrease damage when falling. Ability still in design.
+### Dodge
+Have a chance to half all damage taken. This ability is usable by everyone regardless of player's level.
 
 ## Passive Unlocked Abilities
 ### Thick Skin
 Thick Skin will decrease damage taken from physical based weapons. Ability still in design.
 
-### Arrow Deflect
+### Bullet Proof
 Have a chance to negate damage from arrows. Ability still in design.
 
-### Dodge
-Have a chance to negate damage from melee weapons. Ability still in design.
+### Roll
+This ability should decrease damage when falling. Can stack with Dodge. Ability still in design.
 
 ### Iron Muscles 
 Weapons have a chance to lose additional durability when striking you. Ability still in design.
 
 ### Runners Diet
 When running, have a chance to negate hunger loss. Ability still in design.
+
+## Riposte
+When Dodge activates, deal up to 50% of damage back to the target. Ability still in design.
 
 ## Active Unlocked Abilities
 ### Divine Escape
