@@ -4,8 +4,8 @@
 Experience is gained through falling, running, or taking damage. Still under design
 
 ## Default Ability
-### Dodge
-Have a chance to half all damage taken. This ability is usable by everyone regardless of player's level.
+### Roll
+This ability should decrease damage when falling. This ability is usable by everyone regardless of player's level. Ability still in design.
 
 ## Passive Unlocked Abilities
 ### Thick Skin
@@ -14,8 +14,8 @@ Thick Skin will decrease damage taken from physical based weapons. Ability still
 ### Bullet Proof
 Have a chance to negate damage from arrows. Ability still in design.
 
-### Roll
-This ability should decrease damage when falling. Can stack with Dodge. Ability still in design.
+### Dodge
+Have a chance to negate damage from melee attacks. Ability still in design.
 
 ### Iron Muscles 
 Weapons have a chance to lose additional durability when striking you. Ability still in design.
