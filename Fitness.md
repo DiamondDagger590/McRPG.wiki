@@ -1,0 +1,26 @@
+**Fitness** is an skill that adds various abilities to deal with physical related abilities. This skill is unique in the sense that you can only have two abilities from this skill since so many are universally useful. Currently in progress for design
+
+## XP Gain
+Experience is gained through falling, running, or taking damage. Still under design
+
+## Default Ability
+### Roll
+This ability is usable by everyone regardless of player's level.This ability should decrease damage when falling.
+
+## Passive Unlocked Abilities
+### Thick Skin
+Thick Skin will decrease damage taken from physical based weapons. Ability still in design.
+
+### Arrow Deflect
+Have a chance to negate damage from arrows.
+
+### Dodge
+Have a chance to negate damage from melee weapons.
+
+### Iron Muscles 
+Weapons have a chance to lose additional durability when striking you.
+
+## Active Unlocked Abilities
+### Divine Escape
+If you have a bed location, on death you will instead be teleported to your bed at full health. In return you will receive additional damage for the next 30 minutes and you will have a large debuff to earned mcrpg experience for that time as well. 
+
