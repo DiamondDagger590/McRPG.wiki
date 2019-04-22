@@ -71,8 +71,8 @@ Let the power of the God of the Undead enter your bow allowing the next shot to 
 
 Tier | Unlock Level | Wither Duration | Wither Level | Slowness Duration | Slowness Level | Blindness Duration | Cooldown
 --- | --- | --- | --- | --- | --- | --- | ---
-I | 200 | 5 | 1 | 10 | 1 | 10 | 160
-II | 200 | 6 | 1 | 12 | 1 | 12 | 160
-III | 200 | 7 | 1 | 14 | 2 | 14 | 160
-IV | 200 | 8 | 1 | 16 | 2 | 16 | 160
-V | 200 | 10 | 2 | 20 | 1 | 20 | 160
+I | 300 | 5 | 1 | 10 | 1 | 10 | 160
+II | 475 | 6 | 1 | 12 | 1 | 12 | 160
+III | 650 | 7 | 1 | 14 | 2 | 14 | 160
+IV | 825 | 8 | 1 | 16 | 2 | 16 | 160
+V | 1000 | 10 | 2 | 20 | 1 | 20 | 160
