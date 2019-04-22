@@ -23,7 +23,7 @@ Weapons have a chance to lose additional durability when striking you. Ability s
 ### Runners Diet
 When running, have a chance to negate hunger loss. Ability still in design.
 
-## Riposte
+### Riposte
 When Dodge activates, deal up to 50% of damage back to the target. Ability still in design.
 
 ## Active Unlocked Abilities
