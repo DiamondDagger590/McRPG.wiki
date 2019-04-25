@@ -23,9 +23,6 @@ Weapons have a chance to lose additional durability when striking you. Ability s
 ### Runners Diet
 When running, have a chance to negate hunger loss. Ability still in design.
 
-### Riposte
-When Dodge activates, deal up to 50% of damage back to the target. Ability still in design.
-
 ## Active Unlocked Abilities
 ### Divine Escape
 If you have a bed location, on death you will instead be teleported to your bed at full health. In return you will receive additional damage for the next 30 minutes and you will have a large debuff to earned mcrpg experience for that time as well. Ability still in design.
