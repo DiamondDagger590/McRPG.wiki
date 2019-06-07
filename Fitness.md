@@ -66,4 +66,12 @@ V | 800 | 12
 
 ## Active Unlocked Abilities
 ### Divine Escape
-If you have a bed location, on death you will instead be teleported to your bed at full health. In return you will receive additional damage for the next 30 minutes and you will have a large debuff to earned mcrpg experience for that time as well. Ability still in design.
+If you have a bed location, on death you will instead be teleported to your bed at full health. In return you will receive additional damage for the next 30 minutes and you will have a large debuff to earned mcrpg experience for that time as well.
+
+Tier | Unlock Level | McRPG Exp Penalty | McRPG Expe Penalty Duration | Damage Penalty | Damage Penalty Duration | Cooldown
+--- | --- | --- | --- | --- | --- | ---
+I | 300 | 30.0% | 1800 seconds | 15.0% | 1800 seconds | 7200 seconds
+II | 475 | 29.0% | 1800 seconds | 15.0% | 1800 seconds | 7200 seconds
+III | 650 | 27.0% | 1800 seconds | 14.0% | 1800 seconds | 7200 seconds
+IV | 825 | 25.0% | 1800 seconds | 12.0% | 1800 seconds | 7200 seconds
+V | 1000 | 22.5% | 1800 seconds | 10.0% | 1800 seconds | 7200 seconds
