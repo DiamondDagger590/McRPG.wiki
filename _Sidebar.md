@@ -17,7 +17,6 @@
 * [Excavation](https://github.com/Eunoians/McRPG/wiki/Excavation)
 * [Fitness](https://github.com/Eunoians/McRPG/wiki/Fitness)
 * [Alchemy](https://github.com/Eunoians/McRPG/wiki/Alchemy)
-* [~~Acrobatics~~](https://github.com/Eunoians/Mcmmox/wiki/Acrobatics)
 * [Abilities](https://github.com/Eunoians/Mcmmox/wiki/Abilities)
 ### Misc
 * [Skill Books](https://github.com/Eunoians/McRPG/wiki/Skill-Books)
