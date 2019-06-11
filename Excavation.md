@@ -11,7 +11,7 @@ This ability is usable by everyone regardless of player's level. By default this
 
 ## Passive Unlocked Abilities
 ### Buried Treasure
-Buried Treasure is an ability similar to Diamond Flowers, allowing players to discover various items by digging blocks. This ability is still a work in progress and more info will be added later.
+Buried Treasure is an ability similar to [Diamond Flowers](https://github.com/Eunoians/McRPG/wiki/Herbalism#diamond-flowers), allowing players to discover various items by digging blocks. This ability is still a work in progress and more info will be added later.
 
 Tier | Unlock Level
 --- | ---
@@ -22,7 +22,7 @@ IV | 375
 V | 500
 
 ### Larger Spade
-Larger Spade is an ability similar to Heavy Swing, allowing a chance of AOE mining when breaking certain blocks. This ability is still a work in progress and more info will be added later.
+Larger Spade is an ability similar to [Heavy Swing](https://github.com/Eunoians/McRPG/wiki/Woodcutting#heavy-swing), allowing a chance of AOE mining when breaking certain blocks. This ability is still a work in progress and more info will be added later.
 
 Tier | Unlock Level | Activation Chance | Radius
 --- | --- | --- | ---
@@ -68,7 +68,7 @@ IV | 650 | 6 blocks | ??? seconds
 V | 800 | 7 blocks | ??? seconds
 
 ### Frenzy Dig
-Frenzy Dig is an ability similar to Super Breaker, granting Haste and an increased double drop chance for a short while. This ability is still a work in progress and more info will be added later.
+Frenzy Dig is an ability similar to [Super Breaker](https://github.com/Eunoians/McRPG/wiki/Mining#super-breaker), granting Haste and an increased double drop chance for a short while. This ability is still a work in progress and more info will be added later.
 
 Tier | Unlock Level | Duration | Extraction Chance Increase | Cooldown
 --- | --- | --- | --- | ---
