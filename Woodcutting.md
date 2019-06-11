@@ -60,12 +60,35 @@ V | 850 | 14
 * WOODED_MOUNTAINS
 
 ## Active Unlocked Abilities
-### Temporal Harvest
-Ready your axe and break a sapling to harvest wood, leaves, saplings and apples from the saplings future. This ability is good for those who like building and just need to quickly restock wood without having to spend a lot of time going out and manually harvesting it.
-
-
 ### Hesperides Apples
 Eat an apple or a golden unenchanted apple to gain a short random potion effect. If an apple type can offer more than one effect, then one is randomly selected. By default a normal apple gives Speed, giving apples a small use since they can be utilized for quick transportation.
 
+Tier | Unlock Level | Cooldown
+--- | --- | --- 
+I | 100 | 100 seconds
+II | 225 | 90 seconds
+III | 350 | 80 seconds
+IV | 500 | 70 seconds
+V | 650 | 60 seconds
+
+### Temporal Harvest
+Ready your axe and break a sapling to harvest wood, leaves, saplings and apples from the saplings future. This ability is good for those who like building and just need to quickly restock wood without having to spend a lot of time going out and manually harvesting it.
+
+Tier | Unlock Level | Wood Drop Range | Sapling Drop Range | Apple Drop Range | Cooldown
+--- | --- | --- | --- | --- | ---
+I | 200 | 5-20 | 1-2 | 0-1 | 180 seconds
+II | 350 | 10-30 | 2-5 | 1-2 | 180 seconds
+III | 500 | 15-40 | 3-6 | 2 | 180 seconds
+IV | 650 | 25-50 | 5-8 | 2-3 | 180 seconds
+V | 800 |  30-64 | 7-10 | 3-5 | 180 seconds
+
 ### Demeters Shrine
 Demeters Shrine allows player to construct a shrine of leaves surrounding water. By tossing in a gold block you will gain a 1-5% exp boost for mcrpg skills that are collection based, ie) mining, herbalism etc. This will last 5 minutes and have a cooldown of 15 minutes. This ability can be activated anywhere, even in a cave for example, allowing players to activate it once they discover a valuable patch of ores. 
+
+Tier | Unlock Level | Exp Boost | Duration | Cooldown
+--- | --- | --- | --- | ---
+I | 250 | 1% | 900 seconds | 3600 seconds
+II | 400 | 2% | 900 seconds | 3600 seconds
+III | 550 | 3% | 900 seconds | 3600 seconds
+IV | 700 | 4% | 900 seconds | 3600 seconds
+V | 850 | 5% | 900 seconds | 3600 seconds
