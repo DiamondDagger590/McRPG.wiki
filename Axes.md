@@ -1,3 +1,5 @@
+# Skill is planned for development
+
 **Axes** is an skill that adds various abilities to make fighting with an axe more effective. Most passive abilities focus on buffing the default Armour Shred ability, whilst the others are more damage output based abilities.
 
 ## XP Gain
