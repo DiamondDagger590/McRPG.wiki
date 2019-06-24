@@ -138,3 +138,38 @@ mcrpg.woodcutting.use.nymphsvitality | Grants access to use Nymphs Vitality
 mcrpg.woodcutting.use.temporalharvest | Grants access to use Temporal Harvest
 mcrpg.woodcutting.use.hesperidesapples | Grants access to use Hesperides Apples
 mcrpg.woodcutting.use.demetersshrine | Grants access to use Demeters Shrine
+mcrpg.fitness.* | Grants access to all Fitness features
+mcrpg.fitness.unlock.* | Grants access to unlocking all Fitness abilities
+mcrpg.fitness.unlock.thickskin | Grants access to unlock Thick Skin
+mcrpg.fitness.unlock.bulletproof | Grants access to unlock Bullet Proof
+mcrpg.fitness.unlock.dodge | Grants access to unlock Dodge
+mcrpg.fitness.unlock.ironmuscles | Grants access to unlock Iron Muscles
+mcrpg.fitness.unlock.runnersdiet | Grants access to unlock Runners Diet
+mcrpg.fitness.unlock.divineescape | Grants access to unlock Divine Escape
+mcrpg.fitness.level | Grants access to leveling fitness
+mcrpg.fitness.use.* | Grants access to use all  fitness abilities
+mcrpg.fitness.use.roll | Grants access to use Roll
+mcrpg.fitness.use.thickskin | Grants access to use Thick Skin
+mcrpg.fitness.use.bulletproof | Grants access to use Bullet Proof
+mcrpg.fitness.use.dodge | Grants access to use Dodge
+mcrpg.fitness.use.ironmuscles | Grants access to use Iron Muscles
+mcrpg.fitness.use.runnersdiet | Grants access to use Runners Diet
+mcrpg.fitness.use.divineescape | Grants access to use Divine Escape
+mcrpg.excavation.* | Grants access to all Excavation features
+mcrpg.excavation.unlock.* | Grants access to unlocking all Excavation abilities
+mcrpg.excavation.unlock.extraction | Grants access to unlock Extraction
+mcrpg.excavation.unlock.buriedtreasure | Grants access to unlock Buried Treasure
+mcrpg.excavation.unlock.largerspade | Grants access to unlock Larger Spade
+mcrpg.excavation.unlock.manadeposit | Grants access to unlock Mana Deposit
+mcrpg.excavation.unlock.frenzydig | Grants access to unlock Frenzy Dig
+mcrpg.excavation.unlock.handdigging | Grants access to unlock Hand Digging
+mcrpg.excavation.unlock.pansshrine | Grants access to unlock Pans Shrine
+mcrpg.excavation.level | Grants access to leveling Excavation
+mcrpg.excavation.use.* | Grants access to use all  Excavation abilities
+mcrpg.excavation.use.extraction | Grants access to use Extraction
+mcrpg.excavation.use.buriedtreasure | Grants access to use Buried Treasure
+mcrpg.excavation.use.largerspade | Grants access to use Larger Spade
+mcrpg.excavation.use.manadeposit | Grants access to use Mana Deposit
+mcrpg.excavation.use.frenzydig | Grants access to use Frenzy Dig
+mcrpg.excavation.use.handdigging | Grants access to use Hand Digging
+mcrpg.excavation.use.pansshrine | Grants access to use Pans Shrine
