@@ -173,3 +173,20 @@ mcrpg.excavation.use.manadeposit | Grants access to use Mana Deposit
 mcrpg.excavation.use.frenzydig | Grants access to use Frenzy Dig
 mcrpg.excavation.use.handdigging | Grants access to use Hand Digging
 mcrpg.excavation.use.pansshrine | Grants access to use Pans Shrine
+mcrpg.fishing.* | Grants access to all Fishing features
+mcrpg.fishing.unlock.* | Grants access to unlocking all Fishing abilities
+mcrpg.fishing.unlock.poseidonsfavor | Grants access to unlock Poseidons Favor
+mcrpg.fishing.unlock.magictouch | Grants access to unlock Magic Touch
+mcrpg.fishing.unlock.seagodsblessing | Grants access to unlock Sea Gods Blessing
+mcrpg.fishing.unlock.sunkenarmory | Grants access to unlock Sunken Armory
+mcrpg.fishing.unlock.shake | Grants access to unlock Shake
+mcrpg.fishing.unlock.superrod | Grants access to unlock Super Rod
+mcrpg.fishing.level | Grants access to leveling fishing
+mcrpg.fishing.use.* | Grants access to use all  fishing abilities
+mcrpg.fishing.use.poseidonsfavor | Grants access to use Poseidons Favor
+mcrpg.fishing.use.magictouch | Grants access to use Magic Touch
+mcrpg.fishing.use.seagodsblessing | Grants access to use Sea Gods Blessing
+mcrpg.fishing.use.sunkenarmory | Grants access to use Sunken Armory
+mcrpg.fishing.use.shake | Grants access to use Shake
+mcrpg.fishing.use.superrod | Grants access to use Super Rod
+mcrpg.fishing.use.greatrod | Grants access to use Great Rod
