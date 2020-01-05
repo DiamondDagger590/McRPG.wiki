@@ -13,11 +13,11 @@ Bleed+ is a Bleed modifier that increases the amount of damage dealt by the defa
 
 Tier | Unlock Level | Activation Chance | Bleed Damage Buff
 --- | --- | --- | ---
-I | 50 | 15% | 1
-II | 125 | 17.5% | 1
-III | 250 | 22.5% | 1
-IV | 375 | 30.0% | 1
-V | 500 | 40.0% | 1
+I | 50 | 30% | 1
+II | 125 | 40% | 1
+III | 250 | 50% | 1
+IV | 375 | 75.5% | 1
+V | 500 | 100% | 1
 
 ### Deeper Wound
 Deeper Wound is a Bleed modifier that increases the duration of the Bleed affect. This ability is one of the most powerful modifiers, however it does not boast a 100% activation rate. Every tier upgrade will upgrade the activation rate and/or the duration boost. By default, a Tier I Deeper Wound has a 33.3% chance of giving 2 extra seconds to Bleed. At the max tier, this has a 60% chance of extending the duration by 7 seconds, making it a very punishing ability when combined with Bleed+.
@@ -47,11 +47,11 @@ Rage Spike is an ability that is activated by a player holding down their crouch
 
 Tier | Unlock Level | Charge Time | Damage | Cooldown
 --- | --- | --- | --- | ---
-I | 100 | 5 seconds | 1 | 140 seconds
-II | 225 | 4 seconds | 1 | 140 seconds
-III | 350 | 3 seconds | 2 | 140 seconds
-IV | 500 | 2 seconds | 3 | 140 seconds
-V | 650 | 1 second | 3 | 140 seconds
+I | 100 | 2.5 seconds | 1 | 140 seconds
+II | 225 | 2.3 seconds | 1 | 140 seconds
+III | 350 | 2.0 seconds | 2 | 140 seconds
+IV | 500 | 1.5 seconds | 3 | 140 seconds
+V | 650 | 1.0 second | 3 | 140 seconds
 
 
 ### Serrated Strikes
@@ -70,8 +70,8 @@ Tainted Blade is a new ability that is activated in the same manner as Serrated 
 
 Tier | Unlock Level | Strength Duration | Resistance Duration | Hunger Duration | Cooldown
 --- | --- | --- | --- | --- | --- 
-I | 300 | 5 seconds | 5 seconds | 15 seconds | 160 seconds
-II | 475 | 6 seconds | 6 seconds | 20 seconds | 160 seconds
-III | 650 | 7 seconds | 7 seconds | 30 seconds | 160 seconds
-IV | 825 | 10 seconds | 10 seconds | 45 seconds | 160 seconds
-V | 1000 | 15 seconds | 15 seconds | 60 seconds | 160 seconds
+I | 300 | 5 seconds | 5 seconds | 10 seconds | 160 seconds
+II | 475 | 6 seconds | 6 seconds | 15 seconds | 160 seconds
+III | 650 | 7 seconds | 7 seconds | 25 seconds | 160 seconds
+IV | 825 | 10 seconds | 10 seconds | 30 seconds | 160 seconds
+V | 1000 | 15 seconds | 15 seconds | 45 seconds | 160 seconds
