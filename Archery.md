@@ -8,8 +8,8 @@ Experience is gained through hitting mobs or players by shooting them with a bow
 This ability is usable by everyone regardless of player's level. By default this should max out at the highest archery level; 1000 giving a 15% chance to Daze the target. This ability has a chance force the player to look up, freezing them and making them dizzy. 
 
 ## Passive Unlocked Abilities
-### Punture
-Puncture is an ability that has a chance to inflict Bleed from the Swords skill. This ability will use any modifiers from the Swords skill such as Bleed+, Deeper Wound and Vampire. 
+### Puncture
+Puncture is an ability that has a chance to inflict Bleed from the Swords skill. This ability will use any modifiers from the Swords skill such as Bleed+, Deeper Wound and Vampire. This ability is very useful for players who have invested a lot into their Swords skill while also making it worthwhile to grind for even pure archery users.
 
 Tier | Unlock Level | Activation Chance 
 --- | --- | --- 
@@ -20,7 +20,7 @@ IV | 375 | 7.5%
 V | 500 | 10.0% 
 
 ### Tipped Arrows
-Tipped arrows is an ability that has a chance to inflict players shot by normal arrows with Poison, Slowness or Blindness. This is the default out of box configuration. It is possible to use any potion effect so these values may differ from server to server
+Tipped arrows is an ability that has a chance to inflict players shot by normal arrows with Poison, Slowness or Blindness. This is the default out of box configuration. It is possible to use any potion effect so these values may differ from server to server. This ability is best used either as a support role or when approaching for melee combat.
 
 Tier | Unlock Level | Activation Chance | Poison Level | Poison Duration | Slowness Level | Slowness Duration | Blindness Duration
 --- | --- | --- | --- | --- | --- | --- | ---
@@ -32,7 +32,7 @@ V | 700 | 11.5% | 1 | 5 | 2 | 7 | 5
 
 
 ### Combo
-Combo is an ability that increases damage of consecutive shots done by a player. Higher level increases the multiplier and the length between shots.
+Combo is an ability that increases damage of consecutive shots done by a player. Higher level increases the multiplier and the length between shots. This is best used when shooting incoming melee players, allowing easier hits and high damage before the enemy can reach you.
 
 Tier | Unlock Level | Max Length Between Shots | Damage Multiplier | Cooldown Between Activation
 --- | --- | --- | --- | --- 
@@ -56,7 +56,7 @@ IV | 500 | 12 | 1.4 | 120
 V | 650 | 15 | 1.5 | 120
 
 ### Blessing Of Apollo
-Summon the power of the Sun God embed your fired arrow with Apollo's power. The next arrow will ignite the target and remove their positive potion effects. Activating this ability also provides fire resistance for a short time.
+Summon the power of the Sun God embeds your fired arrow with Apollo's power. The next arrow will ignite the target and remove their positive potion effects. Activating this ability also provides fire resistance for a short time. This ability is a great counter to berserk abilities such as Tainted Blade or Blood Lust, allowing you to remove all buffs and leave the opponent weakened by the rebound effects.
 
 Tier | Unlock Level | Fire Resistance Duration | Ignite Duration | Cooldown
 --- | --- | --- | --- | --- 
@@ -67,7 +67,7 @@ IV | 650 | 20 | 11 | 120
 V | 800 | 25 | 13 | 120
 
 ### Curse of Hades
-Let the power of the God of the Undead enter your bow allowing the next shot to deal Wither, slowness and blindness to the target.
+Let the power of the God of the Undead enter your bow allowing the next shot to deal Wither, slowness and blindness to the target. This ability is best used to land a final blow on an opponent, drastically reducing their chances to escape your grasp. 
 
 Tier | Unlock Level | Wither Duration | Wither Level | Slowness Duration | Slowness Level | Blindness Duration | Cooldown
 --- | --- | --- | --- | --- | --- | --- | ---
