@@ -1,4 +1,4 @@
-**Unarmed** is an skill that adds various abilities to make fighting with your fist more effective. By default McRPG boosts damage dealt with a fist by 2, dealing a heart and a half per hit. Disarm has also had its mechanics changed from the original plugin! Instead of dropping the item on the ground, instead the plugin searches for the first empty slot in a player's inventory. If none are found, then the item will be dropped on the ground.
+**Unarmed** is an skill that adds various abilities to make fighting with your fist more effective. By default McRPG boosts damage dealt with a fist by 2, dealing a heart and a half per hit. Disarm has also had its mechanics changed from McMMO! Instead of dropping the item on the ground, instead the plugin searches for the first empty slot in a player's inventory. If none are found, then the item will be dropped on the ground.
 
 ## XP Gain
 Experience is gained through hitting mobs or players with your fist. 
@@ -15,12 +15,12 @@ Tier | Unlock Level | Disarm Resist Buff
 --- | --- | ---
 I | 50 | 5%
 II | 125 | 10%
-III | 250 | 15%
-IV | 375 | 20%
-V | 500 | 25%
+III | 250 | 20%
+IV | 375 | 30%
+V | 500 | 40%
 
 ### Disarm
-Disarm is a popular ability that is most often associated with the Unarmed ability. The ability has a chance at making an opponent drop their held item. At the base tier, this ability has a 1% chance of activation capping at a 7.5% chance at max tier. This has been majorly nerfed from the old McMMO due to the fact that it was extremely spammable and easily abused, often resulting in the skill overall being disabled.
+Disarm is a popular ability that is most often associated with the Unarmed ability. The ability has a chance at making an opponent drop their held item. At the base tier, this ability has a 1% chance of activation capping at a 7.5% chance at max tier. This has been majorly nerfed from McMMO due to the fact that it was extremely spammable and easily abused, often resulting in the skill overall being disabled.
 
 Tier | Unlock Level | Disarm Chance
 --- | --- | ---
@@ -31,19 +31,19 @@ IV | 575 | 5%
 V | 700 | 7.5%
 
 ### Iron Arm
-Iron Arm is a returning ability from the previous Mcmmo. This ability has different mechanics than the original in order to counter the frequent complaints against unarmed. At the base tier, the ability has a 25% chance of adding +1 damage to an attack and at the max tier, it has a 100% chance of boosting the damage by 2, giving 2 hearts of damage a hit.
+Iron Arm is an ability seen in the popular McMMO. This ability has different mechanics than the original in order to counter the frequent complaints against unarmed. At the base tier, the ability has a 25% chance of adding +1 damage to an attack and at the max tier, it has a 100% chance of boosting the damage by 2, giving 2 hearts of damage a hit.
 
 Tier | Unlock Level | Damage Buff Chance | Damage Buff
 --- | --- | --- | ---
-I | 250 | 25% | +1
-II | 400 | 50% | +1
-III | 550 | 75% | +1 
-IV | 700 | 75% | +2
-V | 850 | 100% | +2
+I | 250 | 50% | +1 dmg
+II | 400 | 60% | +1 dmg
+III | 550 | 70% | +2 dmg
+IV | 700 | 80% | +2 dmg
+V | 850 | 90% | +3 dmg
 
 ## Active Unlocked Abilities
 ### Beserk
-Beserk is an active ability returning from the original plugin. The ability will shine brightest when dealing with a DPS enemy. The mechanics are once again changed from the original however. In this version, at the base tier, it adds +1 damage a hit, 3% disarm rate, lasting for 2 seconds. And the max tier, it adds +2 damage, +10% disarm rate, lasting for 5 seconds. More info will be added later.
+Beserk is an active ability also seen in McMMO. The ability will shine brightest when dealing with a DPS enemy. The mechanics are once again changed from the original however. In this version, at the base tier, it adds +1 damage a hit, 3% disarm rate, lasting for 2 seconds. And the max tier, it adds +2 damage, +10% disarm rate, lasting for 5 seconds. More info will be added later.
 
 Tier | Unlock Level | Disarm Chance Boost | Damage Buff | Duration | Cooldown
 --- | --- | --- | --- | --- | ---
