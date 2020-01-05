@@ -46,6 +46,7 @@ V | 850 | 3-4
 ## Active Unlocked Abilities
 ### Whirlwind Strike
 Whirlwind Strike is an ability that can be activated by attacking an entity after readying. However, in order to use the abilities, your offhand must be empty in order to 'swing' the axe with two hands. This ability will deal minor damage to all nearby enemies and send them flying. 
+
 Tier | Unlock Level | Damage | Range
 --- | --- | --- | ---
 I | 100 | 1 | 2 blocks
