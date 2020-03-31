@@ -1,4 +1,4 @@
-##Papi
+## Papi
 McRPG currently supports the following Papi placeholders:
 PlaceHolder | Usage
 --- | ---
