@@ -191,3 +191,20 @@ mcrpg.fishing.use.sunkenarmory | Grants access to use Sunken Armory
 mcrpg.fishing.use.shake | Grants access to use Shake
 mcrpg.fishing.use.superrod | Grants access to use Super Rod
 mcrpg.fishing.use.greatrod | Grants access to use Great Rod
+mcrpg.sorcery.* | Grants access to all Sorcery features
+mcrpg.sorcery.unlock.* | Grants access to unlocking all Sorcery abilities
+mcrpg.sorcery.unlock.circesrecipes | Grants access to unlock Circes Recipes
+mcrpg.sorcery.unlock.potionaffinity | Grants access to unlock Potion Affinity
+mcrpg.sorcery.unlock.manaaffinity | Grants access to unlock Mana Affinity
+mcrpg.sorcery.unlock.circesprotection | Grants access to unlock Circes Protection
+mcrpg.sorcery.unlock.hadesdomain | Grants access to unlock Hades Domain
+mcrpg.sorcery.unlock.circesshrine | Grants access to unlock Circes Shrine
+mcrpg.sorcery.level | Grants access to leveling sorcery
+mcrpg.sorcery.use.* | Grants access to use all  sorcery abilities
+mcrpg.sorcery.use.circesrecipes | Grants access to use Circes Recipes
+mcrpg.sorcery.use.potionaffinity | Grants access to use Potion Affinity
+mcrpg.sorcery.use.manaaffinity | Grants access to use Mana Affinity
+mcrpg.sorcery.use.circesprotection | Grants access to use Circes Protection
+mcrpg.sorcery.use.hadesdomain | Grants access to use Hades Domain
+mcrpg.sorcery.use.circesshrine | Grants access to use Circes Shrine
+mcrpg.sorcery.use.hastybrew | Grants access to use Hasty Brew
