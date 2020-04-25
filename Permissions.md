@@ -4,6 +4,8 @@ Permission Node | Permission Given
 mcrpg.* | Grants permission to every mcrpg stub. (Different from mcadmin.*)
 mcrpg.display | Grants permission to use /mcdisplay command
 mcrpg.redeem | Grants access to use the /mcredeem command
+mcrpg.mcexp | Grants access to use the /mcexp command
+mcrpg.mcspy | Grants access to /mcspy command
 mcadmin.* | Grants access to all mcadmin perks
 mcadmin.unlink | Allows for admins to unlink chests by breaking them
 mcadmin.give.* | Grants access to all Give sub commands
