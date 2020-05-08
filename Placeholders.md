@@ -10,3 +10,4 @@ PlaceHolder | Usage
 %mcrpg_skillname_level% | This represents the players skill level. Replace skillname with whatever skill you wish
 %mcrpg_skillname_exp% | This represents the players current exp for a skill. Replace skillname with whatever skill you wish
 %mcrpg_skillname_exp_needed% | This represents the players exp needed to level up in a skill.  Replace skillname with whatever skill you wish
+%mcrpg_party_name% | Returns N/A if the player is not in a party, otherwise returns the party name
