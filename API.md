@@ -1,7 +1,7 @@
 ## API Notes
 ***
 
-###Using API
+### Using API
 To use the api, consult https://jitpack.io/#Eunoians/McRPG for how to use the releases with either gradle or maven
 ### Abilities
 Each player has an instance of every ability called _BaseAbility_. This contains info related to each ability and can be cast into it's corresponding class. To verify the type, use an enum value from _DefaultAbilities_ or _UnlockedAbilities_. Both enums are also of the interface _GenericAbility_ to allow accepting either or as a parameter
