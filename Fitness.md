@@ -1,4 +1,4 @@
-**Fitness** is an skill that adds various abilities to deal with physical related abilities. This skill is unique in the sense that you can only have two abilities from this skill since so many are universally useful. Currently in progress for design
+**Fitness** is an skill that adds various abilities to deal with physical related abilities.
 
 ## XP Gain
 Experience is gained through falling or taking damage. Feather falling will increase the amount of exp gained.
