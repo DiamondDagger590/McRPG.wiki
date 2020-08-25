@@ -17,6 +17,7 @@
 * [Excavation](https://github.com/Eunoians/McRPG/wiki/Excavation)
 * [Fitness](https://github.com/Eunoians/McRPG/wiki/Fitness)
 * [Sorcery](https://github.com/Eunoians/McRPG/wiki/Sorcery)
+* [Taming](https://github.com/Eunoians/McRPG/wiki/Taming)
 * [Abilities](https://github.com/Eunoians/Mcmmox/wiki/Abilities)
 ### Misc
 * [Skill Books](https://github.com/Eunoians/McRPG/wiki/Skill-Books)
